@@ -1,0 +1,9 @@
+<ModMetaData>
+ <name>RimParallel</name>
+ <author>ZanozaDisgord</author>
+ <packageId>zanozadisgord.rimparallel</packageId>
+ <modVersion>1</modVersion>
+ <supportedVersions><li>1.7</li></supportedVersions>
+ <loadAfter><li>zanozadisgord.mapsimlod</li></loadAfter>
+ <description>Фоновая подготовка сохранённых снимков для MapSimLod v5. Не изменяет тики игры.</description>
+</ModMetaData>
